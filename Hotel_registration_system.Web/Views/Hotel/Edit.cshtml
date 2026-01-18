@@ -1,0 +1,49 @@
+﻿@model HotelRegistration
+<form method="post">
+    <div class="border p-3 mt-4">
+        <div class="row pb-2">
+            <h2 class="text-primary">Update User Information</h2>
+            <hr />
+        </div>
+        <div class="mb-3 row p-1">
+            <label asp-for="Username" class="p-0"></label>
+            <input asp-for="Username" class="form-control" />
+        </div>
+        <div class="mb-3 row p-1">
+            <label asp-for="Email" class="p-0"></label>
+            <input asp-for="Email" class="form-control" />
+        </div>
+        <div class="mb-3 row p-1">
+            <label asp-for="Password" class="p-0"></label>
+            <input asp-for="Password" class="form-control" />
+        </div>
+        <div class="mb-3 row p-1">
+            <label asp-for="RoomType" class="p-0"></label>
+            <input asp-for="RoomType" class="form-control" />
+        </div>
+        <div class="mb-3 row p-1">
+            <label asp-for="PricePernight" class="p-0"></label>
+            <input asp-for="PricePernight" class="form-control" />
+        </div>
+        <div class="mb-3 row p-1">
+            <label asp-for="CheckInDate" class="p-0"></label>
+            <input asp-for="CheckInDate" class="form-control" />
+        </div>
+        <div class="mb-3 row p-1">
+            <label asp-for="CheckOutDate" class="p-0"></label>
+            <input asp-for="CheckOutDate" class="form-control" />
+        </div>
+        <div class="row">
+            <div class="col-6 col-md-3">
+                <button type="submit" class="btn btn-primary form-control">Update Information</button>
+            </div>
+            <div class="col-6 col-md-3">
+                <a asp-controller="Hotel" asp-action="Index" class="btn btn-secondary form-control">Back to list</a>
+            </div>
+
+        </div>
+
+
+    </div>
+
+</form>
